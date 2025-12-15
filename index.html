@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MorkoAi – Yapay Zeka Asistanı</title>
+  <meta name="description" content="MorkoAi ile yapay zeka destekli asistan deneyimini hemen keşfet. Android ve iOS için indir." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #11162a;
+      --primary: #6ae3ff;
+      --secondary: #7c7cff;
+      --text: #e6e9f2;
+      --muted: #aab0d6;
+      --accent: linear-gradient(135deg, var(--primary), var(--secondary));
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #1a2350, transparent 60%),
+                  radial-gradient(1200px 600px at 90% 10%, #2b1b5e, transparent 60%),
+                  var(--bg);
+      color: var(--text);
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .3px; }
+    .logo-badge {
+      width: 40px; height: 40px; border-radius: 12px; background: var(--accent);
+      display: grid; place-items: center; color: #0b0f19; font-weight: 900;
+    }
+    .hero { display: grid; grid-template-columns: 1fr; gap: 32px; margin-top: 64px; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 20px; padding: 28px; box-shadow: 0 20px 40px rgba(0,0,0,.35);
+    }
+    h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin: 0 0 16px; }
+    p { color: var(--muted); font-size: 16px; }
+    .badges { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 24px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: 14px;
+      text-decoration: none; color: #0b0f19; font-weight: 700; background: var(--accent);
+    }
+    .btn.secondary { background: #1b2142; color: var(--text); border: 1px solid rgba(255,255,255,.18); }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+    @media (max-width: 900px) { .features { grid-template-columns: 1fr; } }
+    .feature { padding: 18px; border-radius: 16px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); }
+    .feature h3 { margin: 0 0 6px; }
+    .mock {
+      height: 420px; border-radius: 24px; background:
+      linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)),
+      radial-gradient(300px 200px at 50% 10%, #3a3aff55, transparent 60%);
+      display: grid; place-items: center; font-weight: 800; color: var(--muted);
+    }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-badge"><img src="https://i.ibb.co/pjSQ19Km/photo-2025-12-15-20-26-50.jpg" alt="MorkoAi Logo" style="width:28px;height:28px;border-radius:6px;"></div>
+        <div>MorkoAi</div>
+      </div>
+      <a class="btn secondary" href="#download">Hemen İndir</a>
+    </header>
+
+    <section class="hero">
+      <div class="card" style="text-align:center; padding:48px 28px;">
+        <h1>Yapay Zeka Asistanın<br/>MorkoAi</h1>
+        <p style="max-width:520px;margin:0 auto;">Hızlı, akıllı ve Türkçe uyumlu yapay zeka asistanı. Sor, üret, öğren — hepsi tek uygulamada.</p>
+        <div class="badges" id="download" style="justify-content:center; margin-top:32px;">
+          <a class="btn" href="MorkoAi.apk" download style="font-size:18px;padding:18px 26px;">📥 APK İndir</a>
+        </div>
+        <div class="features" style="margin-top:40px;">
+          <div class="feature"><h3>⚡ Hızlı Yanıt</h3><p>Anında cevaplar ve akıcı sohbet.</p></div>
+          <div class="feature"><h3>🧠 Akıllı Üretim</h3><p>Metin, fikir ve içerik üretimi.</p></div>
+          <div class="feature"><h3>🔒 Güvenli</h3><p>Veri gizliliği önceliğimiz.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> MorkoAi. Tüm hakları saklıdır.</p>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
